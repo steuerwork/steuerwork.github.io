@@ -142,10 +142,14 @@ code {
   background: var(--sw-surface-muted);
 }
 
-/* The logo's bars, large and in the expressive accents. Decorative only. */
+/* The logo, large. Decorative: the brand link already names the project. */
 .hero-art {
   justify-self: center;
   inline-size: min(100%, 15rem);
+}
+
+.hero-art img {
+  inline-size: 100%;
   block-size: auto;
 }
 
@@ -153,22 +157,6 @@ code {
   .hero-art {
     display: none;
   }
-}
-
-.art-frame {
-  stroke: var(--sw-primary);
-}
-
-.art-aqua {
-  fill: var(--sw-accent-aqua);
-}
-
-.art-violet {
-  fill: var(--sw-accent-violet);
-}
-
-.art-lime {
-  fill: var(--sw-accent-lime);
 }
 
 /* Cards in a grid. */
@@ -336,7 +324,7 @@ code {
   }
 
   .hero-art {
-    inline-size: min(100%, 20rem);
+    inline-size: min(100%, 16rem);
   }
 
   .feature-grid .card,
@@ -503,7 +491,7 @@ code {
   }
 
   :root:not([data-theme="light"]) .theme-dark-only {
-    display: inline;
+    display: revert;
   }
 }
 
@@ -513,6 +501,6 @@ code {
   }
 
   :root[data-theme="dark"] .theme-dark-only {
-    display: inline;
+    display: revert;
   }
 }

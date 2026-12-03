@@ -15,7 +15,7 @@ It is a static site without a build step: everything in `site/` is published as 
 | `site/css/site.css` | Styles of the website only, using the `--sw-*` tokens |
 | `site/js/theme.js` | Theme switch (System, Hell, Dunkel); the only script, and optional |
 | `site/fonts/cabin/` | Cabin, copied from the application, with its licence (SIL OFL 1.1) |
-| `site/icons/` | The logo, one file per theme |
+| `site/icons/` | The official logo, one file per theme, byte for byte as provided. The brand boards are drafts and are not used. |
 | `site/og-image.png`, `site/apple-touch-icon.png` | Generated from `assets/` |
 | `assets/` | Sources of the generated images |
 
@@ -36,7 +36,7 @@ Raw colour values belong in `tokens.css` only. The one exception is `theme-color
 
 The postal address in the Impressum is an image on purpose, so it isn't harvested as text. Its source is deliberately not in this repository: to change it, render the new address in Cabin 16 px at twice the size (`#17213A` for light, `#F3F5FF` for dark, transparent background) and replace `site/impressum/anschrift-*.png`.
 
-- `site/apple-touch-icon.png`: `rsvg-convert -w 180 -h 180 assets/apple-touch-icon.svg -o site/apple-touch-icon.png`
+- `site/apple-touch-icon.png` (180 × 180): a screenshot of `assets/apple-touch-icon.html` in Chromium.
 - `site/og-image.png` (1200 × 630): a 1200 × 630 screenshot of `assets/og-image.html` in Chromium, after the fonts have loaded.
 
 ## Previewing

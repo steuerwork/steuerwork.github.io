@@ -1,0 +1,3 @@
+# Vendored third-party files keep their exact upstream bytes, like in the
+# application repository.
+site/fonts/** -text

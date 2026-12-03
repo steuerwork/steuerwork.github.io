@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Source of site/og-image.png (1200 × 630). Render with assets/render.sh. -->
+<html lang="de" data-theme="light">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../site/css/tokens.css">
+<style>
+  html, body { margin: 0; }
+  body {
+    inline-size: 1200px; block-size: 630px; box-sizing: border-box;
+    display: grid; grid-template-columns: 1fr 300px; align-items: center; gap: 48px;
+    padding: 72px 88px; background: var(--sw-canvas); color: var(--sw-text);
+    font-family: var(--sw-font-sans);
+  }
+  .brand { display: flex; align-items: center; gap: 20px; font-size: 44px; font-weight: 700; margin-block-end: 48px; }
+  .brand img { inline-size: 64px; block-size: 64px; }
+  h1 { margin: 0 0 24px; font-size: 64px; line-height: 1.12; font-weight: 700; }
+  p { margin: 0; font-size: 28px; line-height: 1.4; color: var(--sw-text-muted); }
+  .art-frame { stroke: var(--sw-primary); }
+  .art-aqua { fill: var(--sw-accent-aqua); }
+  .art-violet { fill: var(--sw-accent-violet); }
+  .art-lime { fill: var(--sw-accent-lime); }
+</style>
+</head>
+<body>
+  <div>
+    <div class="brand"><img src="../site/icons/logo-light.svg" alt="">SteuerWork</div>
+    <h1>Deine Steuern.<br>Deine Daten.<br>Dein Server.</h1>
+    <p>Quelloffene Arbeitsumgebung für deutsche Steuererklärungen</p>
+  </div>
+  <svg viewBox="0 0 240 240" width="300" height="300" aria-hidden="true">
+    <path class="art-frame" d="M196 64V52a28 28 0 0 0-28-28H52a28 28 0 0 0-28 28v136a28 28 0 0 0 28 28h116a28 28 0 0 0 28-28v-12" fill="none" stroke-width="20" stroke-linecap="round"/>
+    <rect class="art-aqua" x="56" y="132" width="32" height="52" rx="10"/>
+    <rect class="art-violet" x="104" y="104" width="32" height="80" rx="10"/>
+    <rect class="art-lime" x="152" y="68" width="32" height="116" rx="10"/>
+  </svg>
+</body>
+</html>

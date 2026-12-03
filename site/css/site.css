@@ -504,3 +504,21 @@ code {
     display: revert;
   }
 }
+
+/* Two short sections next to each other on wide screens. */
+.side-by-side {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--sw-space-64);
+}
+
+@media (min-width: 64rem) {
+  .side-by-side {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.side-by-side > section > h2 {
+  font-size: var(--sw-font-size-title);
+  line-height: var(--sw-line-height-title);
+}

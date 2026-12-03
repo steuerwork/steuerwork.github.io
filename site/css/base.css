@@ -309,45 +309,40 @@ main {
   }
 }
 
-/* Theme switcher: three buttons that each submit the choice at once, so it
-   needs neither JavaScript nor a separate apply button. The pressed one is
-   marked by aria-pressed, a border and its background, not colour alone. */
+/* Theme switcher: three icon buttons that each submit the choice at once,
+   so it needs neither JavaScript nor a separate apply button. It stays
+   quiet: no frame or background. The chosen mode is marked by aria-pressed
+   and a filled icon in the primary colour, so not by colour alone. */
 
 .theme-options {
   display: flex;
   gap: var(--sw-space-4);
-  padding: var(--sw-space-4);
-  border: 1px solid var(--sw-control-border);
-  border-radius: var(--sw-radius-control);
-  background: var(--sw-surface);
 }
 
 .theme-switch .theme-option {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--sw-space-8);
+  display: inline-grid;
+  place-items: center;
   min-block-size: var(--sw-target-min);
   min-inline-size: var(--sw-target-min);
-  padding-inline: var(--sw-space-8);
-  border: 2px solid transparent;
-  border-radius: var(--sw-radius-small);
+  padding: 0;
+  border: 0;
+  border-radius: var(--sw-radius-control);
   background: transparent;
-  color: var(--sw-text);
-  font-weight: var(--sw-font-weight-semibold);
+  color: var(--sw-text-muted);
 }
 
 .theme-switch .theme-option:hover {
   background: var(--sw-surface-muted);
+  color: var(--sw-text);
 }
 
 .theme-switch .theme-option[aria-pressed="true"] {
-  border-color: var(--sw-primary);
-  background: var(--sw-primary-soft);
-  color: var(--sw-on-primary-soft);
+  color: var(--sw-primary);
 }
 
 .theme-option .icon {
+  inline-size: var(--sw-icon-size);
+  block-size: var(--sw-icon-size);
   fill: none;
   stroke: currentColor;
   stroke-width: var(--sw-icon-stroke);
@@ -355,23 +350,8 @@ main {
   stroke-linejoin: round;
 }
 
-/* Icons alone on small screens; the label stays the accessible name. */
-@media (max-width: 47.99rem) {
-  .theme-option-label {
-    position: absolute;
-    inline-size: 1px;
-    block-size: 1px;
-    margin: -1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-}
-
-@media (min-width: 48rem) {
-  .theme-switch .theme-option {
-    padding-inline: var(--sw-space-12);
-  }
+.theme-option[aria-pressed="true"] .icon {
+  fill: currentColor;
 }
 
 /* Content building blocks. */
@@ -916,7 +896,7 @@ table.calculation tfoot td {
   }
 
   .theme-switch .theme-option[aria-pressed="true"] {
-    border-color: Highlight;
+    color: Highlight;
   }
 }
 
